@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PopSpark | Feel The Spark</title>
+    <meta name="description" content="Unleash the fizz. Ignite your energy. PopSpark is the ultimate futuristic premium soda brand.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="bubbles-container"></div>
+    
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <h1 class="glow-text">Feel The Spark</h1>
+            <p class="subheading">Unleash the fizz. Ignite your energy.</p>
+            <button class="cta-btn pulse">Explore the Spark</button>
+        </div>
+    </section>
+
+    <section class="scroll-sequence" id="scroll-sequence">
+        <div class="sticky-container">
+            <canvas id="can-canvas"></canvas>
+            <div class="glow-overlay" id="glow-overlay"></div>
+        </div>
+    </section>
+
+    <section class="explosion-reveal" id="explosion">
+        <div class="explosion-content">
+            <h2 class="glow-text neon-pink">Bursting with Flavor</h2>
+            <div class="splash-graphics"></div>
+            <button class="cta-btn neon-pink-btn">Order Now</button>
+        </div>
+    </section>
+
+    <section class="flavors" id="flavors">
+        <h2 class="section-title">Our Signature Sparks</h2>
+        <div class="flavors-grid">
+            <div class="flavor-card" style="--flavor-color: #00D4FF;">
+                <div class="card-glow"></div>
+                <img src="assets/images/berry_blast_can_1778934390420.png" alt="Berry Blast Can" class="flavor-img">
+                <h3>Berry Blast</h3>
+                <p>Electric blueberry infused with pure energy.</p>
+            </div>
+            <div class="flavor-card" style="--flavor-color: #FF007F;">
+                <div class="card-glow"></div>
+                <img src="assets/images/neon_watermelon_can_1778934543919.png" alt="Neon Watermelon Can" class="flavor-img">
+                <h3>Neon Watermelon</h3>
+                <p>A high-voltage wave of summer freshness.</p>
+            </div>
+            <div class="flavor-card" style="--flavor-color: #8A2BE2;">
+                <div class="card-glow"></div>
+                <img src="assets/images/galaxy_grape_can_1778934562953.png" alt="Galaxy Grape Can" class="flavor-img">
+                <h3>Galaxy Grape</h3>
+                <p>Deep space grape, sparkling like the cosmos.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="about-container">
+            <div class="glowing-divider"></div>
+            <h2 class="section-title">The PopSpark Origin</h2>
+            <p class="brand-story">
+                Born in the neon-lit streets of the future, PopSpark was engineered for those who move faster than light. We didn't just create a soda; we bottled lightning. Every drop is a surge of crisp, electrifying flavor designed to ignite your senses and propel you forward.
+            </p>
+            <div class="glowing-divider"></div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="newsletter">
+                <h3>Stay Plugged In</h3>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+            <div class="socials">
+                <a href="#" class="social-icon">IG</a>
+                <a href="#" class="social-icon">X</a>
+                <a href="#" class="social-icon">TT</a>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2026 PopSpark. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
